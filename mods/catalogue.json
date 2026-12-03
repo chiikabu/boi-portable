@@ -1742,8 +1742,8 @@
    "name": "REPENTOGON (browser)",
    "description": "A REPENTOGON-compatible API for the browser port. Not REPENTOGON itself: its Lua functions and callbacks, rebuilt for the game version the port runs, a part at a time. Mods see it only once what they use is covered.",
    "version": "1",
-   "bytes": 153216,
-   "unpacked": 526753,
+   "bytes": 154700,
+   "unpacked": 536848,
    "files": 20,
    "parts": 1,
    "workshop": "3127536138"
